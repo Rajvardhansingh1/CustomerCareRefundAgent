@@ -1,0 +1,179 @@
+.checker {
+  background: var(--field);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  padding: 1.5rem;
+}
+
+.form {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.choices {
+  border: 0;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.5rem;
+}
+
+.choices legend {
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  padding: 0;
+}
+
+.choice {
+  display: flex;
+  gap: 0.75rem;
+  align-items: flex-start;
+  padding: 0.625rem 0.75rem;
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  cursor: pointer;
+}
+
+.choice:has(input:checked) {
+  border-color: var(--ink);
+}
+
+.choice input {
+  margin-top: 0.3rem;
+  accent-color: var(--accent);
+}
+
+.field {
+  display: grid;
+  gap: 0.25rem;
+}
+
+.field label {
+  font-weight: 600;
+}
+
+.hint {
+  color: var(--muted);
+  font-size: 0.9375rem;
+}
+
+.field input {
+  font: inherit;
+  color: inherit;
+  padding: 0.5rem 0.625rem;
+  border: 1px solid #b9b2a5;
+  border-radius: var(--radius);
+  background: var(--field);
+  max-width: 14rem;
+  min-height: 2.75rem;
+}
+
+.submit {
+  justify-self: start;
+  font: inherit;
+  font-weight: 600;
+  color: var(--accent-ink);
+  background: var(--accent);
+  border: 0;
+  border-radius: var(--radius);
+  padding: 0.75rem 1.25rem;
+  min-height: 2.75rem;
+  cursor: pointer;
+}
+
+.submit:hover {
+  background: #185a3c;
+}
+
+.submit:disabled {
+  opacity: 0.7;
+  cursor: progress;
+}
+
+.note {
+  color: var(--muted);
+  font-size: 0.9375rem;
+  margin: 0;
+}
+
+.error {
+  margin: 1.25rem 0 0;
+  color: var(--late);
+  font-weight: 600;
+}
+
+.result {
+  margin-top: 1.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--rule);
+}
+
+.result h3 {
+  font-size: 1.125rem;
+  margin-top: 1.25rem;
+}
+
+.owed {
+  font-size: 1.125rem;
+}
+
+.owedAmount {
+  font-family: var(--font-serif), Georgia, serif;
+  font-weight: 700;
+  font-size: 1.75rem;
+  color: var(--accent);
+}
+
+.steps {
+  padding-left: 1.25rem;
+  margin: 0;
+}
+
+.steps li + li {
+  margin-top: 0.5rem;
+}
+
+.deadlines {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.deadlines li {
+  padding: 0.75rem 0;
+  border-bottom: 1px solid var(--rule);
+}
+
+.deadlineRow {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.25rem 1rem;
+  font-weight: 600;
+}
+
+.passed {
+  color: var(--late);
+}
+
+.upcoming {
+  color: var(--ink);
+}
+
+.source {
+  margin: 0.25rem 0 0;
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
+.disclaimer {
+  margin: 1.25rem 0 0;
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
+@media (max-width: 30rem) {
+  .checker {
+    padding: 1rem;
+  }
+}

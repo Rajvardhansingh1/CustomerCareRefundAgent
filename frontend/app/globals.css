@@ -1,0 +1,63 @@
+:root {
+  --paper: #faf7f2;
+  --ink: #1c1b19;
+  --muted: #5e5a52;
+  --rule: #e4ded3;
+  --field: #ffffff;
+  /* The one accent: money coming back. Used on the main action and the amount owed. */
+  --accent: #1f6f4a;
+  --accent-ink: #ffffff;
+  /* State colour only: a deadline that has passed. */
+  --late: #a23b2a;
+
+  --radius: 6px;
+  --measure: 40rem;
+  --font-body: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", "Noto Sans Devanagari", sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 1.0625rem;
+  line-height: 1.6;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-serif), Georgia, serif;
+  line-height: 1.2;
+  margin: 0 0 0.75rem;
+}
+
+p {
+  margin: 0 0 1rem;
+}
+
+a {
+  color: var(--accent);
+  text-underline-offset: 0.15em;
+}
+
+:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+  }
+}

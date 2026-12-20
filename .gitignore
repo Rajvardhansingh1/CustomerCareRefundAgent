@@ -1,0 +1,67 @@
+# Project docs and agent memory: kept local, never pushed
+docs/
+marketing/
+
+# Secrets (keep .env.example tracked)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*.json
+token*.json
+client_secret*.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+dist/
+build/
+
+# Node / React frontend
+node_modules/
+.vite/
+.next/
+out/
+coverage/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Hosting tooling
+.vercel/
+.render/
+
+# Local data: user screenshots, emails and exports must never be committed (S-22, S-25)
+uploads/
+data/
+*.sqlite
+*.db
+*.log
+
+# Claude Code local settings
+.claude/settings.local.json
+
+# Editors and OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local browser-test output (Playwright screenshots, snapshots, logs)
+.playwright-mcp/
+
+
+howToRun.txt
